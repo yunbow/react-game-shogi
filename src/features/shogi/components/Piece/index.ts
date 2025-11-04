@@ -1,0 +1,1 @@
+export { PieceComponent } from './Piece';

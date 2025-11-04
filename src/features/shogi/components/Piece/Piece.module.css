@@ -1,0 +1,48 @@
+.piece {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s;
+}
+
+.gote {
+  transform: rotate(180deg);
+  color: var(--color-destructive);
+}
+
+.sente {
+  color: var(--color-foreground);
+}
+
+.piece:hover {
+  transform: scale(1.05);
+}
+
+.piece.gote:hover {
+  transform: rotate(180deg) scale(1.05);
+}
+
+@media (max-width: 1200px) {
+  .piece {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .piece {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+}

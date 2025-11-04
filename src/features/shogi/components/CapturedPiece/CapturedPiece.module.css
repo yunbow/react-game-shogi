@@ -1,0 +1,40 @@
+.capturedPiece {
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  position: relative;
+  cursor: pointer;
+}
+
+.gote {
+  color: var(--color-destructive);
+}
+
+.sente {
+  color: var(--color-foreground);
+}
+
+.capturedPiece:hover {
+  transform: scale(1.1);
+}
+
+.capturedCount {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  background-color: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

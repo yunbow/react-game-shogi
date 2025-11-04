@@ -1,0 +1,60 @@
+.boardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.boardCoordinates {
+  display: flex;
+  justify-content: space-around;
+}
+
+.xCoordinates {
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+.yCoordinates {
+  flex-direction: column;
+  height: 540px;
+  margin-right: 5px;
+  justify-content: space-around;
+}
+
+.boardWithYCoordinates {
+  display: flex;
+  flex-direction: row;
+}
+
+.board {
+  width: 540px;
+  height: 540px;
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  grid-template-rows: repeat(9, 1fr);
+  background-color: var(--color-muted);
+  border: 2px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 1200px) {
+  .board {
+    width: 450px;
+    height: 450px;
+  }
+
+  .yCoordinates {
+    height: 450px;
+  }
+}
+
+@media (max-width: 576px) {
+  .board {
+    width: 360px;
+    height: 360px;
+  }
+
+  .yCoordinates {
+    height: 360px;
+  }
+}
